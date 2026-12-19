@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-hermes-maintenance
-description: Maintain SigmaOS-agent-hermes (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-hermes (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-hermes Maintenance & Parity Skill
