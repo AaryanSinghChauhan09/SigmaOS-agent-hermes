@@ -1,6 +1,6 @@
 # SigmaOS-agent-hermes
 
-GitHub description is a placeholder; component scope remains unclassified.
+Hermes Agent integration.
 
 ## Overview
 
